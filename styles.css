@@ -1,0 +1,56 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: white;
+    color: black;
+}
+  
+  .grid {
+    display: grid;
+    gap: 15px;
+    padding: 15px;
+}
+  
+  header, nav, article, aside {
+    padding: 12px;
+    border-radius: 8px;
+    background: white;
+    border: 2px solid #1B9AAA;
+  }
+  
+  footer {
+    padding: 12px;
+    border-radius: 8px;
+    background: #1B9AAA;
+    border: 2px solid #1B9AAA;
+  }
+
+  header {
+    background: #FF7F11;
+    color: white;
+    border-color: #FF7F11;
+    font-weight: bold;
+}
+  
+  nav a {
+    text-decoration: none;
+    color: #1B9AAA;
+    font-weight: bold;
+    margin-right: 8px;
+}
+  
+  nav a:hover {
+    color: #FF7F11;
+} 
+ 
+  article:hover, aside:hover, nav:hover {
+    border-color: #FF7F11;
+}
+  
+   @media (max-width: 700px) {
+    .home-layout, .about-layout, .contact-layout {
+      grid-template-columns: 1;
+    }
+}
+  
